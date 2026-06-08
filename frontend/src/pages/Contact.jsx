@@ -57,6 +57,25 @@ const Contact = () => {
   const handleSubmit = (event) => {
     event.preventDefault();
     if (!validate()) return;
+
+    const subject = `Consultation Request — ${form.company}`;
+    const body = [
+      `Name: ${form.name}`,
+      `Email: ${form.email}`,
+      `Company: ${form.company}`,
+      `Country: ${form.country}`,
+      `Industry: ${form.industry}`,
+      `Preferred Contact Method: ${form.method}`,
+      "",
+      "Expansion Goals:",
+      form.goals,
+    ].join("\n");
+
+    const mailto = `mailto:growth@globisync.com?subject=${encodeURIComponent(
+      subject
+    )}&body=${encodeURIComponent(body)}`;
+
+    window.location.href = mailto;
     setSubmitted(true);
   };
 
@@ -232,9 +251,13 @@ const Contact = () => {
                 <h2 className="font-serif text-3xl md:text-4xl text-[#0A192F] tracking-tight leading-tight">
                   Thank you, {form.name.split(" ")[0] || "there"}.
                 </h2>
+                <p className="mt-2 text-[#333333] text-[15px]">
+                  You can also call us directly on <a href="tel:+447309721673" className="text-[#0A192F] font-semibold underline underline-offset-4">+44 7309 721 673</a>.
+                </p>
                 <p className="mt-4 text-[#333333] text-[15px] leading-relaxed max-w-xl">
-                  We&apos;ve received your consultation request. A member of the GlobiSync team will get
-                  in touch within two business days. In the meantime, you can also reach us directly.
+                  Your email client should have opened with your consultation details pre-filled and
+                  addressed to <strong>growth@globisync.com</strong>. Please send it from there — or
+                  contact us directly using the options below.
                 </p>
                 <div className="mt-8 flex flex-col sm:flex-row gap-3">
                   <a
