@@ -6,13 +6,11 @@ import SectionHeading from "@/components/site/SectionHeading";
 const countries = [
   "United Kingdom",
   "India",
-  "Pakistan",
-  "Bangladesh",
-  "Vietnam",
-  "Thailand",
+  "European Union",
   "United States",
   "United Arab Emirates",
   "Singapore",
+  "Africa",
   "Other",
 ];
 
