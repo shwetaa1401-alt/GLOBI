@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Mail, Linkedin, ArrowUpRight, MapPin } from "lucide-react";
+import { Mail, Linkedin, ArrowUpRight, MapPin, Phone } from "lucide-react";
 import { FOOTER } from "@/lib/testIds";
 
 export const Footer = () => {
@@ -36,8 +36,9 @@ export const Footer = () => {
               {[
                 ["/", "Home"],
                 ["/about", "About"],
-                ["/services", "Services"],
-                ["/fulfillment", "Fulfillment"],
+                ["/solutions", "Solutions"],
+                ["/advisory", "Advisory"],
+                ["/infrastructure", "Infrastructure"],
                 ["/industries", "Industries"],
                 ["/contact", "Contact"],
               ].map(([to, label]) => (
@@ -65,11 +66,21 @@ export const Footer = () => {
               <li>
                 <a
                   data-testid={FOOTER.emailLink}
-                  href="mailto:hello@globisync.co.uk"
+                  href="mailto:growth@globisync.com"
                   className="inline-flex items-center gap-3 text-white/80 hover:text-[#D4AF37] transition-colors"
                 >
                   <Mail className="h-4 w-4 text-[#D4AF37]" />
-                  hello@globisync.co.uk
+                  growth@globisync.com
+                </a>
+              </li>
+              <li>
+                <a
+                  data-testid="footer-phone-link"
+                  href="tel:+447309721673"
+                  className="inline-flex items-center gap-3 text-white/80 hover:text-[#D4AF37] transition-colors"
+                >
+                  <Phone className="h-4 w-4 text-[#D4AF37]" />
+                  +44 7309 721 673
                 </a>
               </li>
               <li>

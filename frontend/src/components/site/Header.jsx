@@ -6,8 +6,9 @@ import { NAV } from "@/lib/testIds";
 const links = [
   { to: "/", label: "Home", testid: NAV.home, end: true },
   { to: "/about", label: "About", testid: NAV.about },
-  { to: "/services", label: "Services", testid: NAV.services },
-  { to: "/fulfillment", label: "Fulfillment", testid: NAV.fulfillment },
+  { to: "/solutions", label: "Solutions", testid: NAV.services },
+  { to: "/advisory", label: "Advisory", testid: "nav-advisory-link" },
+  { to: "/infrastructure", label: "Infrastructure", testid: NAV.fulfillment },
   { to: "/industries", label: "Industries", testid: NAV.industries },
   { to: "/contact", label: "Contact", testid: NAV.contact },
 ];

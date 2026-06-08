@@ -1,12 +1,11 @@
 import { Link } from "react-router-dom";
-import { ArrowUpRight, Quote, Award, Globe, Compass, TrendingUp } from "lucide-react";
+import { ArrowUpRight, Quote, Globe, Compass, TrendingUp } from "lucide-react";
 import SectionHeading from "@/components/site/SectionHeading";
 
 const principles = [
   { icon: Compass, title: "Strategic Clarity", desc: "Every engagement starts with a sharp diagnostic — what to enter, how to enter, in what order." },
   { icon: Globe, title: "International Perspective", desc: "We think in corridors, not single countries. UK ↔ Asia ↔ Emerging is our default lens." },
   { icon: TrendingUp, title: "Operational Execution", desc: "Strategy without execution is theatre. We build, ship and run alongside our clients." },
-  { icon: Award, title: "Disciplined Standards", desc: "McKinsey-style structure with founder-grade urgency." },
 ];
 
 const About = () => {
@@ -63,9 +62,9 @@ const About = () => {
           <div className="lg:col-span-5">
             <div className="relative">
               <img
-                src="https://images.pexels.com/photos/20374423/pexels-photo-20374423.jpeg"
-                alt="Sunny Chauhan, Founder of GlobiSync"
-                className="w-full aspect-[4/5] object-cover grayscale-[15%]"
+                src="https://customer-assets.emergentagent.com/job_market-expansion-hub-2/artifacts/4aj1wr6v_Sunny.jpg"
+                alt="Sunny C, Founder of GlobiSync"
+                className="w-full aspect-[4/5] object-cover object-center"
               />
               <div className="absolute -bottom-4 -right-4 bg-[#D4AF37] text-[#0A192F] px-6 py-3 text-xs uppercase tracking-[0.22em] font-bold">
                 Founder & Principal Consultant
@@ -75,7 +74,7 @@ const About = () => {
           <div className="lg:col-span-7 lg:pl-8">
             <div className="overline mb-4">Founder</div>
             <h2 className="font-serif text-4xl md:text-6xl text-[#0A192F] tracking-tight leading-[1.05]">
-              Sunny Chauhan
+              Sunny C
             </h2>
             <p className="mt-2 text-[#333333] text-sm uppercase tracking-[0.2em]">MBA · United Kingdom</p>
 
@@ -117,7 +116,7 @@ const About = () => {
             title="How we work — and why brands keep us close."
             align="center"
           />
-          <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-gray-200">
+          <div className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-px bg-gray-200">
             {principles.map((p) => {
               const Icon = p.icon;
               return (

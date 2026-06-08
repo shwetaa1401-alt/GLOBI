@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ArrowUpRight, Mail, Calendar, CheckCircle2, MapPin, Globe2 } from "lucide-react";
+import { ArrowUpRight, Mail, Phone, Calendar, CheckCircle2, MapPin, Globe2 } from "lucide-react";
 import { CONTACT } from "@/lib/testIds";
 import SectionHeading from "@/components/site/SectionHeading";
 
@@ -21,9 +21,21 @@ const initial = {
   email: "",
   company: "",
   country: "",
+  industry: "",
   goals: "",
   method: "Email",
 };
+
+const industries = [
+  "Fashion",
+  "Beauty",
+  "Lifestyle",
+  "Home & Living",
+  "Handmade",
+  "Food & Specialty",
+  "Manufacturing",
+  "Other",
+];
 
 const Contact = () => {
   const [form, setForm] = useState(initial);
@@ -36,6 +48,7 @@ const Contact = () => {
     if (!form.email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) e.email = "Valid email required";
     if (!form.company.trim()) e.company = "Required";
     if (!form.country) e.country = "Select a country";
+    if (!form.industry) e.industry = "Select an industry";
     if (!form.goals.trim() || form.goals.trim().length < 10) e.goals = "Tell us a little more";
     setErrors(e);
     return Object.keys(e).length === 0;
@@ -140,6 +153,25 @@ const Contact = () => {
                   </Field>
                 </div>
 
+                <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <Field label="Industry" error={errors.industry}>
+                    <select
+                      data-testid="contact-industry-select"
+                      value={form.industry}
+                      onChange={onChange("industry")}
+                      className="gs-input"
+                    >
+                      <option value="">Select industry</option>
+                      {industries.map((c) => (
+                        <option key={c} value={c}>
+                          {c}
+                        </option>
+                      ))}
+                    </select>
+                  </Field>
+                  <div />
+                </div>
+
                 <div className="mt-6">
                   <Field label="Your Expansion Goals" error={errors.goals}>
                     <textarea
@@ -184,7 +216,7 @@ const Contact = () => {
                   data-testid={CONTACT.submit}
                   className="btn-shine mt-10 inline-flex items-center gap-2 bg-[#0A192F] text-white px-8 py-4 text-sm font-semibold tracking-wide hover:bg-[#112240] transition-colors"
                 >
-                  Submit Request <ArrowUpRight className="h-4 w-4" />
+                  Schedule a Consultation <ArrowUpRight className="h-4 w-4" />
                 </button>
                 <p className="mt-4 text-xs text-[#6B7280]">
                   We respect your information. It is used solely to schedule your consultation.
@@ -216,7 +248,7 @@ const Contact = () => {
                   </a>
                   <a
                     data-testid={CONTACT.emailLink}
-                    href="mailto:hello@globisync.co.uk"
+                    href="mailto:growth@globisync.com"
                     className="inline-flex items-center justify-center gap-2 border border-[#0A192F] text-[#0A192F] px-6 py-3 text-sm font-semibold tracking-wide hover:bg-[#0A192F] hover:text-white transition-colors"
                   >
                     <Mail className="h-4 w-4" /> Email Us
@@ -240,7 +272,12 @@ const Contact = () => {
               {
                 icon: Mail,
                 label: "Email",
-                content: <a href="mailto:hello@globisync.co.uk" className="text-[#0A192F] underline underline-offset-4">hello@globisync.co.uk</a>,
+                content: <a href="mailto:growth@globisync.com" className="text-[#0A192F] underline underline-offset-4">growth@globisync.com</a>,
+              },
+              {
+                icon: Phone,
+                label: "Phone",
+                content: <a href="tel:+447309721673" className="text-[#0A192F] underline underline-offset-4">+44 7309 721 673</a>,
               },
               {
                 icon: MapPin,
