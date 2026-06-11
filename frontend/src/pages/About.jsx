@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowUpRight, Quote, Globe, Compass, TrendingUp } from "lucide-react";
+import { ArrowUpRight, Globe, Compass, TrendingUp } from "lucide-react";
 import SectionHeading from "@/components/site/SectionHeading";
 
 const principles = [
@@ -62,48 +62,37 @@ const About = () => {
           <div className="lg:col-span-5">
             <div className="relative">
               <img
-                src="https://customer-assets.emergentagent.com/job_market-expansion-hub-2/artifacts/4aj1wr6v_Sunny.jpg"
-                alt="Sunny C, Founder of GlobiSync"
+                src="https://customer-assets.emergentagent.com/job_market-expansion-hub-2/artifacts/a0dhx1e6_1765287647070.jpg"
+                alt="Shweta Chauhan, Founder & Director of GlobiSync"
                 className="w-full aspect-[4/5] object-cover object-center"
               />
               <div className="absolute -bottom-4 -right-4 bg-[#D4AF37] text-[#0A192F] px-6 py-3 text-xs uppercase tracking-[0.22em] font-bold">
-                Founder & Principal Consultant
+                Founder & Director
               </div>
             </div>
           </div>
           <div className="lg:col-span-7 lg:pl-8">
-            <div className="overline mb-4">Founder</div>
+            <div className="overline mb-4">Our Founder</div>
             <h2 className="font-serif text-4xl md:text-6xl text-[#0A192F] tracking-tight leading-[1.05]">
-              Sunny C
+              Shweta Chauhan
             </h2>
-            <p className="mt-2 text-[#333333] text-sm uppercase tracking-[0.2em]">MBA · United Kingdom</p>
-
-            <Quote className="h-7 w-7 text-[#D4AF37] mt-8" />
-            <p className="mt-4 text-[#1A1A1A] text-xl md:text-2xl leading-relaxed font-serif italic max-w-2xl">
-              “We don&apos;t sell hope. We sell a method, an operating cadence,
-              and the discipline to compound results across markets.”
+            <p className="mt-2 text-[#333333] text-sm uppercase tracking-[0.2em]">
+              Founder &amp; Director · GlobiSync
             </p>
 
-            <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-px bg-gray-200">
-              {[
-                ["Education", "MBA from a leading UK business school"],
-                ["Tenure", "A decade in international e-commerce"],
-                ["Markets", "UK, India, EU and Southeast Asia"],
-                ["Specialisations", "Marketplace operations · Market entry · Fulfillment"],
-              ].map(([k, v]) => (
-                <div key={k} className="bg-[#F8F9FA] p-6">
-                  <div className="overline mb-2 text-[10px]">{k}</div>
-                  <p className="text-[#1A1A1A] text-sm leading-relaxed">{v}</p>
-                </div>
-              ))}
-            </div>
-
-            <p className="mt-10 text-[#333333] text-[15px] leading-relaxed max-w-2xl">
-              Sunny has spent his career at the intersection of brand, marketplace and operations. He has
-              led marketplace launches, scaled cross-border catalogues, designed warehousing operations
-              and advised founders entering the UK and Asian markets for the first time. His background
-              bridges Western governance with Asian operating reality.
+            <p className="mt-10 text-[#333333] text-[17px] leading-relaxed max-w-2xl">
+              Shweta founded GlobiSync with a simple conviction — that ambitious brands shouldn&apos;t
+              have to guess their way into new markets. She built the business to bring the right
+              expertise, structure and people together in one place, so founders can expand with
+              confidence rather than hope.
             </p>
+
+            <Link
+              to="/advisory"
+              className="mt-10 inline-flex items-center gap-2 text-[#0A192F] text-sm font-semibold tracking-wide hover:gap-3 transition-all"
+            >
+              Meet the advisory team <ArrowUpRight className="h-4 w-4" />
+            </Link>
           </div>
         </div>
       </section>
