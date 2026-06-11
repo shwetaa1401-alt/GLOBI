@@ -38,6 +38,8 @@ const industries = [
 const Contact = () => {
   const [form, setForm] = useState(initial);
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState("");
   const [errors, setErrors] = useState({});
 
   const validate = () => {
@@ -52,34 +54,49 @@ const Contact = () => {
     return Object.keys(e).length === 0;
   };
 
-  const handleSubmit = (event) => {
+  const handleSubmit = async (event) => {
     event.preventDefault();
     if (!validate()) return;
+    setSubmitError("");
+    setSubmitting(true);
 
-    const subject = `Consultation Request — ${form.company}`;
-    const body = [
-      `Name: ${form.name}`,
-      `Email: ${form.email}`,
-      `Company: ${form.company}`,
-      `Country: ${form.country}`,
-      `Industry: ${form.industry}`,
-      `Preferred Contact Method: ${form.method}`,
-      "",
-      "Expansion Goals:",
-      form.goals,
-    ].join("\n");
+    const data = new FormData();
+    data.append("access_key", process.env.REACT_APP_WEB3FORMS_KEY || "");
+    data.append("subject", `New Consultation Request — ${form.company}`);
+    data.append("from_name", "GlobiSync Website");
+    data.append("name", form.name);
+    data.append("email", form.email);
+    data.append("company", form.company);
+    data.append("country", form.country);
+    data.append("industry", form.industry);
+    data.append("preferred_contact_method", form.method);
+    data.append("expansion_goals", form.goals);
+    data.append("botcheck", "");
 
-    const mailto = `mailto:globisyncltd@gmail.com?subject=${encodeURIComponent(
-      subject
-    )}&body=${encodeURIComponent(body)}`;
-
-    window.location.href = mailto;
-    setSubmitted(true);
+    try {
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: data,
+      });
+      const result = await res.json();
+      if (result.success) {
+        setSubmitted(true);
+      } else {
+        throw new Error(result.message || "Submission failed");
+      }
+    } catch (err) {
+      setSubmitError(
+        "We couldn't send your request right now. Please email us directly at globisyncltd@gmail.com or call +44 7309 721 673."
+      );
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   const reset = () => {
     setForm(initial);
     setErrors({});
+    setSubmitError("");
     setSubmitted(false);
   };
 
@@ -231,10 +248,16 @@ const Contact = () => {
                 <button
                   type="submit"
                   data-testid={CONTACT.submit}
-                  className="btn-shine mt-10 inline-flex items-center gap-2 bg-[#0A192F] text-white px-8 py-4 text-sm font-semibold tracking-wide hover:bg-[#112240] transition-colors"
+                  disabled={submitting}
+                  className="btn-shine mt-10 inline-flex items-center gap-2 bg-[#0A192F] text-white px-8 py-4 text-sm font-semibold tracking-wide hover:bg-[#112240] transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
                 >
-                  Schedule a Consultation <ArrowUpRight className="h-4 w-4" />
+                  {submitting ? "Sending…" : "Schedule a Consultation"} {!submitting && <ArrowUpRight className="h-4 w-4" />}
                 </button>
+                {submitError && (
+                  <p data-testid="contact-submit-error" className="mt-4 text-sm text-red-700 bg-red-50 border border-red-200 px-4 py-3">
+                    {submitError}
+                  </p>
+                )}
                 <p className="mt-4 text-xs text-[#6B7280]">
                   We respect your information. It is used solely to schedule your consultation.
                 </p>
@@ -253,9 +276,8 @@ const Contact = () => {
                   You can also call us directly on <a href="tel:+447309721673" className="text-[#0A192F] font-semibold underline underline-offset-4">+44 7309 721 673</a>.
                 </p>
                 <p className="mt-4 text-[#333333] text-[15px] leading-relaxed max-w-xl">
-                  Your email client should have opened with your consultation details pre-filled and
-                  addressed to <strong>globisyncltd@gmail.com</strong>. Please send it from there — or
-                  contact us directly using the options below.
+                  Your consultation request has been sent directly to our team at{" "}
+                  <strong>globisyncltd@gmail.com</strong>. We&apos;ll respond within two business days.
                 </p>
                 <div className="mt-8 flex flex-col sm:flex-row gap-3">
                   <a
