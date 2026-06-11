@@ -17,6 +17,7 @@ const countries = [
 const initial = {
   name: "",
   email: "",
+  phone: "",
   company: "",
   country: "",
   industry: "",
@@ -66,6 +67,7 @@ const Contact = () => {
     data.append("from_name", "GlobiSync Website");
     data.append("name", form.name);
     data.append("email", form.email);
+    data.append("phone", form.phone || "Not provided");
     data.append("company", form.company);
     data.append("country", form.country);
     data.append("industry", form.industry);
@@ -159,6 +161,16 @@ const Contact = () => {
                       onChange={onChange("email")}
                       className="gs-input"
                       placeholder="you@company.com"
+                    />
+                  </Field>
+                  <Field label="Phone (optional)">
+                    <input
+                      data-testid="contact-phone-input"
+                      type="tel"
+                      value={form.phone}
+                      onChange={onChange("phone")}
+                      className="gs-input"
+                      placeholder="+44 7XXX XXX XXX"
                     />
                   </Field>
                   <Field label="Company" error={errors.company}>
