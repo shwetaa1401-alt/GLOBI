@@ -161,12 +161,7 @@ const Advisory = () => {
             </article>
           </div>
 
-          {/* Founder note */}
-          <p className="mt-16 max-w-3xl text-[#6B7280] text-[15px] leading-relaxed italic border-l-2 border-[#D4AF37] pl-6">
-            GlobiSync was founded by <span className="text-[#0A192F] not-italic font-semibold">Shweta Chauhan</span> with
-            a belief that ambitious brands deserve access to senior, experienced guidance. The advisory
-            team she has built reflects exactly that.
-          </p>
+          {/* Founder note removed */}
         </div>
       </section>
 

@@ -56,7 +56,7 @@ const solutions = [
     badge: "For Businesses Seeking Guidance",
     icon: Briefcase,
     title: "Executive Advisory",
-    desc: "Work directly with Sunny Chauhan on marketplace strategy, audits, growth and international expansion planning — without hiring a full-time marketplace manager.",
+    desc: "Work directly with our senior advisory team on marketplace strategy, audits, growth and international expansion planning — without hiring a full-time marketplace manager.",
     to: "/advisory",
     flow: ["Your Team", "Executive Advisor", "Strategy & Execution", "Market Growth"],
   },
@@ -120,7 +120,7 @@ const Home = () => {
         <div className="mx-auto max-w-[1440px] px-6 md:px-12 lg:px-20 pt-24 pb-32 md:pt-32 md:pb-40">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-end">
             <div className="lg:col-span-8 reveal">
-              <div className="overline mb-6 !text-[#D4AF37]">Cross-Border Commerce Platform · United Kingdom</div>
+              <div className="overline mb-6 !text-[#D4AF37]">International Market Access</div>
               <h1 className="font-serif text-white text-4xl sm:text-5xl lg:text-7xl leading-[1.02] tracking-tight">
                 Helping Brands <span className="italic text-[#D4AF37]">Expand</span><br />
                 Beyond Borders.
@@ -288,51 +288,29 @@ const Home = () => {
         </div>
       </section>
 
-      {/* FOUNDER */}
+      {/* TESTIMONIAL / STATEMENT */}
       <section className="bg-[#F8F9FA] py-24 md:py-32 border-y border-gray-200">
-        <div className="mx-auto max-w-[1440px] px-6 md:px-12 lg:px-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          <div className="lg:col-span-5">
-            <div className="relative">
-              <img
-                src="https://customer-assets.emergentagent.com/job_market-expansion-hub-2/artifacts/4aj1wr6v_Sunny.jpg"
-                alt="Sunny C, Founder of GlobiSync"
-                className="w-full aspect-[4/5] object-cover object-center"
-              />
-              <div className="absolute -bottom-4 -right-4 bg-[#D4AF37] text-[#0A192F] px-6 py-3 text-xs uppercase tracking-[0.22em] font-bold">
-                Founder &amp; Principal Advisor
-              </div>
-            </div>
-          </div>
-          <div className="lg:col-span-7 lg:pl-8">
-            <div className="overline mb-4">Leadership</div>
-            <h2 className="font-serif text-3xl md:text-5xl text-[#0A192F] tracking-tight leading-[1.08]">
-              Sunny C
-            </h2>
-            <p className="mt-2 text-[#333333] text-sm uppercase tracking-[0.18em]">MBA · United Kingdom</p>
-
-            <Quote className="h-7 w-7 text-[#D4AF37] mt-8" />
-            <p className="mt-4 text-[#1A1A1A] text-lg md:text-xl leading-relaxed font-serif italic">
-              &ldquo;International growth is not a marketing decision — it is an infrastructure decision.
-              We give brands the warehouse, the marketplace and the guidance to operate abroad as if
-              they were local.&rdquo;
+        <div className="mx-auto max-w-[1440px] px-6 md:px-12 lg:px-20">
+          <div className="max-w-4xl">
+            <div className="overline mb-6">Our Position</div>
+            <Quote className="h-10 w-10 text-[#D4AF37]" />
+            <p className="mt-6 font-serif text-[#0A192F] text-2xl md:text-4xl leading-[1.15] tracking-tight">
+              International growth is not a marketing decision — it is an infrastructure decision. We
+              give brands the warehouse, the marketplace and the guidance to operate abroad as if they
+              were local.
             </p>
-            <p className="mt-8 text-[#333333] text-[15px] leading-relaxed max-w-xl">
-              UK-based with Indian heritage, Sunny brings over a decade of experience across
-              international marketplaces and cross-border commerce. He works directly with businesses
-              navigating market entry and expansion across the UK and Asia.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-10 flex flex-wrap gap-3">
               <Link
                 to="/advisory"
                 className="inline-flex items-center gap-2 bg-[#0A192F] text-white px-6 py-3 text-sm font-semibold tracking-wide hover:bg-[#112240] transition-colors"
               >
-                <Users className="h-4 w-4" /> Work With Sunny
+                <Users className="h-4 w-4" /> Meet the Advisory Team
               </Link>
               <Link
                 to="/about"
                 className="inline-flex items-center gap-2 text-[#0A192F] text-sm font-semibold tracking-wide hover:gap-3 transition-all px-2 py-3"
               >
-                Read the full story <ArrowUpRight className="h-4 w-4" />
+                About GlobiSync <ArrowUpRight className="h-4 w-4" />
               </Link>
             </div>
           </div>
