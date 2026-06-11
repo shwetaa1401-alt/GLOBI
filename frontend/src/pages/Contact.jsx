@@ -303,7 +303,7 @@ const Contact = () => {
               {
                 icon: MapPin,
                 label: "Headquarters",
-                content: <span>London, United Kingdom</span>,
+                content: <span>Birmingham, United Kingdom</span>,
               },
               {
                 icon: Globe2,

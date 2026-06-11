@@ -58,7 +58,7 @@ export const Footer = () => {
               <li className="flex items-start gap-3 text-white/80">
                 <MapPin className="h-4 w-4 mt-0.5 text-[#D4AF37]" />
                 <span>
-                  London, United Kingdom
+                  Birmingham, United Kingdom
                   <br />
                   Operations · UK & India
                 </span>

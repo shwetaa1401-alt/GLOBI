@@ -49,7 +49,7 @@ const About = () => {
               the right partners — and then we run alongside them.
             </p>
             <p>
-              We are equally comfortable in a London boardroom and on a manufacturing floor in Tiruppur,
+              We are equally comfortable in a Birmingham boardroom and on a manufacturing floor in Tiruppur,
               Dhaka or Ho Chi Minh City. That dual fluency is the difference.
             </p>
           </div>
