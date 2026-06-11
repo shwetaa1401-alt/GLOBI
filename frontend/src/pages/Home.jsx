@@ -16,12 +16,7 @@ import {
 import { HERO } from "@/lib/testIds";
 import SectionHeading from "@/components/site/SectionHeading";
 
-const stats = [
-  { value: "2", label: "Infrastructure Hubs · UK & India" },
-  { value: "8+", label: "Marketplaces Covered" },
-  { value: "10+", label: "Years Cross-Border Commerce" },
-  { value: "5+", label: "Markets We Operate Across" },
-];
+const stats = [];
 
 const benefits = [
   {
@@ -167,32 +162,18 @@ const Home = () => {
           </div>
         </div>
 
-        <div className="relative border-t border-white/10 bg-[#0A192F] overflow-hidden">
-          <div className="flex marquee-track whitespace-nowrap py-5">
+        <div className="relative border-t border-b border-[#D4AF37]/30 bg-[#0A192F] overflow-hidden">
+          <div className="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-[#D4AF37] text-[#0A192F] px-5 py-2 text-[10px] uppercase tracking-[0.22em] font-bold hidden md:block">
+            Channels We Operate
+          </div>
+          <div className="flex marquee-track whitespace-nowrap py-6">
             {[...Array(2)].map((_, i) => (
-              <div key={i} className="flex items-center gap-12 px-6 text-white/40 text-xs uppercase tracking-[0.3em]">
+              <div key={i} className="flex items-center gap-10 px-6 text-white text-sm md:text-base uppercase tracking-[0.22em] font-semibold">
                 {["Amazon", "eBay", "Etsy", "TikTok Shop", "International Shopify Orders", "Walmart", "Flipkart", "Noon", "Marketplaces · UK", "Marketplaces · Asia"].map((b) => (
-                  <span key={b + i} className="flex items-center gap-12">
-                    {b} <span className="h-1 w-1 rounded-full bg-[#D4AF37]" />
+                  <span key={b + i} className="flex items-center gap-10">
+                    <span className="text-[#D4AF37]">{b}</span> <span className="h-1.5 w-1.5 rotate-45 bg-[#D4AF37]" />
                   </span>
                 ))}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* STATS */}
-      <section className="border-b border-gray-200">
-        <div className="mx-auto max-w-[1440px] px-6 md:px-12 lg:px-20 py-20">
-          <div className="grid grid-cols-2 md:grid-cols-4">
-            {stats.map((s, i) => (
-              <div
-                key={s.label}
-                className={`p-8 md:p-10 ${i < 3 ? "md:border-r border-gray-200" : ""} ${i < 2 ? "border-r border-gray-200 md:border-r" : ""} ${i < 2 ? "border-b md:border-b-0 border-gray-200" : ""}`}
-              >
-                <div className="font-serif text-5xl md:text-6xl text-[#0A192F] tracking-tight">{s.value}</div>
-                <div className="mt-4 text-sm uppercase tracking-[0.18em] text-[#333333]">{s.label}</div>
               </div>
             ))}
           </div>

@@ -25,7 +25,7 @@ const Advisory = () => {
         <div className="relative mx-auto max-w-[1440px] px-6 md:px-12 lg:px-20">
           <div className="overline mb-6 !text-[#D4AF37]">Advisory Services</div>
           <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl tracking-tight max-w-4xl leading-[1.02]">
-            Work directly with our founder.
+            Work directly with the experts.
           </h1>
           <p className="mt-8 text-white/75 text-lg max-w-2xl leading-relaxed">
             Get experienced marketplace and international expansion guidance — without hiring a
@@ -51,7 +51,7 @@ const Advisory = () => {
                 "Sharp written strategy and quarterly operating reviews",
                 "Marketplace, fulfillment and international expansion depth in one conversation",
                 "Flexible engagement model (monthly retainer, project-based, or board-style)",
-                "Confidential, founder-grade discretion across markets",
+                "Confidential, senior-grade discretion across markets",
               ].map((p) => (
                 <li key={p} className="flex items-start gap-4 border-b border-gray-200 pb-5">
                   <CheckCircle2 className="h-5 w-5 text-[#D4AF37] mt-0.5 flex-shrink-0" />
@@ -85,39 +85,88 @@ const Advisory = () => {
         </div>
       </section>
 
-      {/* Founder mini */}
+      {/* Team */}
       <section className="py-24 md:py-32">
-        <div className="mx-auto max-w-[1440px] px-6 md:px-12 lg:px-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          <div className="lg:col-span-5">
-            <div className="relative">
-              <img
-                src="https://customer-assets.emergentagent.com/job_market-expansion-hub-2/artifacts/4aj1wr6v_Sunny.jpg"
-                alt="Sunny C, Founder of GlobiSync"
-                className="w-full aspect-[4/5] object-cover object-center"
-              />
-              <div className="absolute -bottom-4 -right-4 bg-[#D4AF37] text-[#0A192F] px-6 py-3 text-xs uppercase tracking-[0.22em] font-bold">
-                Founder &amp; Principal Advisor
+        <div className="mx-auto max-w-[1440px] px-6 md:px-12 lg:px-20">
+          <SectionHeading overline="Leadership" title="Your Advisory Team" />
+
+          <div className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-px bg-gray-200">
+            {/* Sunny */}
+            <article className="bg-white p-8 md:p-10">
+              <div className="relative">
+                <img
+                  src="https://customer-assets.emergentagent.com/job_market-expansion-hub-2/artifacts/4aj1wr6v_Sunny.jpg"
+                  alt="Sunny Chauhan, Lead Consultant at GlobiSync"
+                  className="w-full aspect-[4/5] object-cover object-center"
+                />
+                <div className="absolute -bottom-3 -right-3 bg-[#D4AF37] text-[#0A192F] px-5 py-2 text-[10px] uppercase tracking-[0.22em] font-bold">
+                  Lead Consultant
+                </div>
               </div>
-            </div>
+              <div className="mt-10">
+                <h3 className="font-serif text-3xl md:text-4xl text-[#0A192F] tracking-tight leading-[1.05]">
+                  Sunny Chauhan
+                </h3>
+                <p className="mt-2 text-[#333333] text-xs uppercase tracking-[0.2em]">
+                  Lead Consultant · MBA · United Kingdom
+                </p>
+                <Quote className="h-6 w-6 text-[#D4AF37] mt-6" />
+                <p className="mt-3 text-[#1A1A1A] text-[17px] leading-relaxed font-serif italic">
+                  &ldquo;The brands I work with don&apos;t need another agency deck. They need a partner
+                  who has launched, scaled and operated across borders — and will say what needs to be said.&rdquo;
+                </p>
+                <p className="mt-6 text-[#333333] text-[15px] leading-relaxed">
+                  Sunny brings deep hands-on experience across marketplace strategy, international
+                  expansion and cross-border commerce. With an MBA and years of operating across the
+                  UK, Asia and emerging markets, he works directly with GlobiSync&apos;s clients as
+                  their senior advisor — bringing frank, commercially grounded perspective that most
+                  agencies simply can&apos;t offer.
+                </p>
+              </div>
+            </article>
+
+            {/* Zain */}
+            <article className="bg-white p-8 md:p-10">
+              <div className="relative">
+                <img
+                  src="https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg"
+                  alt="Zain Alvi, Senior Advisor at GlobiSync"
+                  className="w-full aspect-[4/5] object-cover object-center grayscale-[10%]"
+                />
+                <div className="absolute -bottom-3 -right-3 bg-[#D4AF37] text-[#0A192F] px-5 py-2 text-[10px] uppercase tracking-[0.22em] font-bold">
+                  Senior Advisor
+                </div>
+              </div>
+              <div className="mt-10">
+                <h3 className="font-serif text-3xl md:text-4xl text-[#0A192F] tracking-tight leading-[1.05]">
+                  Zain Alvi
+                </h3>
+                <p className="mt-2 text-[#333333] text-xs uppercase tracking-[0.2em]">
+                  Senior Advisor · India &amp; Emerging Markets
+                </p>
+                <Quote className="h-6 w-6 text-[#D4AF37] mt-6" />
+                <p className="mt-3 text-[#1A1A1A] text-[17px] leading-relaxed font-serif italic">
+                  &ldquo;Real expansion isn&apos;t just about entering new markets — it&apos;s about
+                  building the right foundations to grow and sustain in them.&rdquo;
+                </p>
+                <p className="mt-6 text-[#333333] text-[15px] leading-relaxed">
+                  With over 25 years of experience scaling brands across Asia, the Middle East, Africa
+                  and Europe, Zain has built and grown businesses across B2C, B2B, D2C, ecommerce,
+                  retail and SaaS. From heading international business at Shaze Luxury Retail to
+                  driving expansion across 40 countries at Aptech, he brings both strategic depth and
+                  on-the-ground execution. Based in Mumbai, he leads GlobiSync&apos;s India and
+                  emerging markets practice.
+                </p>
+              </div>
+            </article>
           </div>
-          <div className="lg:col-span-7 lg:pl-8">
-            <div className="overline mb-4">Your Advisor</div>
-            <h2 className="font-serif text-4xl md:text-5xl text-[#0A192F] tracking-tight leading-[1.05]">
-              Sunny C
-            </h2>
-            <p className="mt-2 text-[#333333] text-sm uppercase tracking-[0.2em]">MBA · United Kingdom</p>
-            <Quote className="h-7 w-7 text-[#D4AF37] mt-8" />
-            <p className="mt-4 text-[#1A1A1A] text-lg md:text-xl leading-relaxed font-serif italic max-w-2xl">
-              &ldquo;The brands I work with don&apos;t need another agency deck. They need a partner
-              who has launched, scaled and operated across borders — and will say what needs to be said.&rdquo;
-            </p>
-            <Link
-              to="/contact"
-              className="mt-10 inline-flex items-center gap-2 bg-[#0A192F] text-white px-6 py-3 text-sm font-semibold tracking-wide hover:bg-[#112240] transition-colors"
-            >
-              Book a Strategy Consultation <ArrowUpRight className="h-4 w-4" />
-            </Link>
-          </div>
+
+          {/* Founder note */}
+          <p className="mt-16 max-w-3xl text-[#6B7280] text-[15px] leading-relaxed italic border-l-2 border-[#D4AF37] pl-6">
+            GlobiSync was founded by <span className="text-[#0A192F] not-italic font-semibold">Shweta Chauhan</span> with
+            a belief that ambitious brands deserve access to senior, experienced guidance. The advisory
+            team she has built reflects exactly that.
+          </p>
         </div>
       </section>
 
@@ -125,7 +174,7 @@ const Advisory = () => {
       <section className="bg-[#0A192F] py-24 md:py-28 text-white">
         <div className="mx-auto max-w-[1440px] px-6 md:px-12 lg:px-20 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
           <h2 className="font-serif text-3xl md:text-4xl tracking-tight max-w-2xl leading-tight">
-            Ready for a senior operator at your side?
+            Ready for a senior advisory team at your side?
           </h2>
           <Link
             to="/contact"
