@@ -254,46 +254,6 @@ const Home = () => {
         </div>
       </section>
 
-      {/* MARKET ACCESS MODEL */}
-      <section className="relative bg-[#0A192F] py-24 md:py-32 text-white overflow-hidden">
-        <img
-          src="https://images.unsplash.com/photo-1562504208-03d85cc8c23e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHwyfHx3b3JsZCUyMG1hcCUyMGFic3RyYWN0JTIwbGluZXN8ZW58MHx8fHwxNzgwMzkwMjYwfDA&ixlib=rb-4.1.0&q=85"
-          alt=""
-          className="absolute inset-0 h-full w-full object-cover opacity-15"
-        />
-        <div className="absolute inset-0 bg-gradient-to-br from-[#0A192F]/95 to-[#112240]/95" />
-        <div className="relative mx-auto max-w-[1440px] px-6 md:px-12 lg:px-20">
-          <SectionHeading
-            invert
-            overline="Market Access Model"
-            title="How a brand reaches a new market through GlobiSync."
-            description="A single integrated flow — from your inventory to local customers — without the cost or complexity of building your own infrastructure overseas."
-          />
-
-          <div className="mt-16 space-y-12">
-            {/* Inbound UK */}
-            <div className="border border-white/15 p-8 md:p-12">
-              <div className="flex flex-wrap items-center gap-3 mb-8">
-                <span className="overline !text-[#D4AF37]">Inbound · UK</span>
-                <span className="h-px w-12 bg-[#D4AF37]" />
-                <span className="text-white/70 text-sm">International brands entering the United Kingdom</span>
-              </div>
-              <FlowDiagram steps={["Your Brand", "UK Warehouse", "UK Marketplaces", "UK Customers"]} invert />
-            </div>
-
-            {/* Outbound Asia */}
-            <div className="border border-white/15 p-8 md:p-12">
-              <div className="flex flex-wrap items-center gap-3 mb-8">
-                <span className="overline !text-[#D4AF37]">Outbound · Asia</span>
-                <span className="h-px w-12 bg-[#D4AF37]" />
-                <span className="text-white/70 text-sm">UK brands expanding into India and emerging Asia</span>
-              </div>
-              <FlowDiagram steps={["UK Brand", "India Warehouse", "Asian Marketplaces", "Asian Customers"]} invert />
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* TESTIMONIAL / STATEMENT */}
       <section className="bg-[#F8F9FA] py-24 md:py-32 border-y border-gray-200">
         <div className="mx-auto max-w-[1440px] px-6 md:px-12 lg:px-20">
