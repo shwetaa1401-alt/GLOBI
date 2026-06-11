@@ -86,7 +86,7 @@ export const Footer = () => {
               <li>
                 <a
                   data-testid={FOOTER.linkedinLink}
-                  href="https://www.linkedin.com"
+                  href="https://www.linkedin.com/company/108482827/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-3 text-white/80 hover:text-[#D4AF37] transition-colors"
