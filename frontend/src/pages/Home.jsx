@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { useState } from "react";
 import {
   ArrowUpRight,
   ChevronRight,
@@ -12,9 +13,13 @@ import {
   Plane,
   ArrowRight,
   Users,
+  FileText,
+  Download,
 } from "lucide-react";
 import { HERO } from "@/lib/testIds";
 import SectionHeading from "@/components/site/SectionHeading";
+import FAQ from "@/components/site/FAQ";
+import LeadMagnetDialog from "@/components/site/LeadMagnetDialog";
 
 const stats = [];
 
@@ -103,6 +108,7 @@ const FlowDiagram = ({ steps, invert = false }) => {
 };
 
 const Home = () => {
+  const [leadOpen, setLeadOpen] = useState(false);
   return (
     <div className="bg-white">
       {/* HERO */}
@@ -341,6 +347,82 @@ const Home = () => {
           </div>
         </div>
       </section>
+
+      {/* LEAD MAGNET */}
+      <section className="relative bg-[#F4ECD8] py-24 md:py-32 overflow-hidden border-y border-[#D4AF37]/30">
+        <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-[#D4AF37]/15 blur-3xl pointer-events-none" />
+        <div className="absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-[#0A192F]/10 blur-3xl pointer-events-none" />
+        <div className="relative mx-auto max-w-[1440px] px-6 md:px-12 lg:px-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div className="lg:col-span-7">
+            <div className="overline mb-5">Free Resource · For Founders &amp; Operators</div>
+            <h2 className="font-serif text-3xl md:text-5xl text-[#0A192F] tracking-tight leading-[1.06]">
+              Not sure if you&apos;re ready to <span className="italic text-[#0A192F]/80">expand internationally</span>?
+            </h2>
+            <p className="mt-6 font-serif italic text-[#0A192F]/80 text-lg md:text-xl leading-relaxed max-w-2xl">
+              Download our free International Expansion Readiness Checklist.
+            </p>
+            <p className="mt-5 text-[#1A1A1A] text-[15px] md:text-base leading-relaxed max-w-2xl">
+              A practical, no-fluff guide covering the 10 key questions every brand should answer before
+              entering a new market. Used by founders and operators to identify gaps, prioritise markets
+              and move with confidence.
+            </p>
+            <div className="mt-10 flex flex-col sm:flex-row gap-3">
+              <button
+                type="button"
+                data-testid="lead-magnet-cta"
+                onClick={() => setLeadOpen(true)}
+                className="btn-shine inline-flex items-center justify-center gap-2 bg-[#0A192F] text-white px-8 py-4 text-sm font-semibold tracking-wide hover:bg-[#112240] transition-colors"
+              >
+                <Download className="h-4 w-4" /> Download Free Checklist
+              </button>
+              <span className="inline-flex items-center gap-2 text-[#0A192F]/60 text-xs uppercase tracking-[0.18em] font-semibold px-2 py-4">
+                PDF · 10 Questions · 2 min read
+              </span>
+            </div>
+          </div>
+          <div className="lg:col-span-5 flex justify-center lg:justify-end">
+            <div className="relative w-full max-w-sm">
+              {/* Stylised document preview */}
+              <div className="absolute -top-3 -left-3 w-full h-full bg-[#0A192F]/10" aria-hidden />
+              <div className="relative bg-white p-8 border border-[#0A192F]/15 shadow-xl">
+                <div className="flex items-center gap-3 border-b border-gray-200 pb-4 mb-5">
+                  <FileText className="h-6 w-6 text-[#D4AF37]" />
+                  <span className="text-[10px] uppercase tracking-[0.22em] font-bold text-[#0A192F]/70">
+                    GlobiSync · PDF
+                  </span>
+                </div>
+                <p className="text-[10px] uppercase tracking-[0.2em] text-[#D4AF37] font-bold">
+                  International Commerce
+                </p>
+                <h3 className="mt-2 font-serif text-2xl text-[#0A192F] leading-tight">
+                  Expansion Readiness Checklist
+                </h3>
+                <ul className="mt-6 space-y-3">
+                  {[
+                    "Validated demand in target market",
+                    "Full landed cost mapped",
+                    "Packaging & regulatory readiness",
+                    "Channel sequencing decided",
+                    "Fulfilment plan in place",
+                    "First 90-day cadence set",
+                  ].map((p) => (
+                    <li key={p} className="flex items-start gap-3 text-xs text-[#1A1A1A]">
+                      <span className="inline-block h-3 w-3 border border-[#D4AF37] mt-0.5 flex-shrink-0" />
+                      <span>{p}</span>
+                    </li>
+                  ))}
+                  <li className="text-xs text-[#6B7280] italic pt-1">+ 4 more questions inside…</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <FAQ />
+
+      <LeadMagnetDialog open={leadOpen} onClose={() => setLeadOpen(false)} />
 
       {/* CTA STRIP */}
       <section className="relative bg-[#0A192F] py-24 md:py-32 overflow-hidden">
