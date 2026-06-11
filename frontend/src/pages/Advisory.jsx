@@ -148,12 +148,14 @@ const Advisory = () => {
             {/* Zain */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
               <div className="lg:col-span-5">
-                <div className="relative overflow-hidden">
-                  <img
-                    src="https://customer-assets.emergentagent.com/job_market-expansion-hub-2/artifacts/u3p4iwhm_image.png"
-                    alt="Zain Alvi, Senior Advisor at GlobiSync"
-                    className="w-full aspect-[4/5] object-cover object-center scale-[1.55] origin-center"
-                  />
+                <div className="relative">
+                  <div className="overflow-hidden">
+                    <img
+                      src="https://customer-assets.emergentagent.com/job_market-expansion-hub-2/artifacts/u3p4iwhm_image.png"
+                      alt="Zain Alvi, Senior Advisor at GlobiSync"
+                      className="w-full aspect-[4/5] object-cover object-center scale-[1.55] origin-center"
+                    />
+                  </div>
                   <div className="absolute -bottom-4 -right-4 bg-[#D4AF37] text-[#0A192F] px-6 py-3 text-xs uppercase tracking-[0.22em] font-bold z-10">
                     Senior Advisor
                   </div>
