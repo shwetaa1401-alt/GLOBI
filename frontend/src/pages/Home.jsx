@@ -366,7 +366,7 @@ const Home = () => {
               Book a Strategy Consultation <ArrowUpRight className="h-4 w-4" />
             </Link>
             <a
-              href="mailto:growth@globisync.com"
+              href="mailto:globisyncltd@gmail.com"
               className="inline-flex items-center justify-center gap-2 border border-white/40 text-white px-8 py-5 text-sm font-semibold tracking-wide hover:bg-white hover:text-[#0A192F] transition-colors"
             >
               Email the Team

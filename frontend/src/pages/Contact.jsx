@@ -69,7 +69,7 @@ const Contact = () => {
       form.goals,
     ].join("\n");
 
-    const mailto = `mailto:growth@globisync.com?subject=${encodeURIComponent(
+    const mailto = `mailto:globisyncltd@gmail.com?subject=${encodeURIComponent(
       subject
     )}&body=${encodeURIComponent(body)}`;
 
@@ -254,7 +254,7 @@ const Contact = () => {
                 </p>
                 <p className="mt-4 text-[#333333] text-[15px] leading-relaxed max-w-xl">
                   Your email client should have opened with your consultation details pre-filled and
-                  addressed to <strong>growth@globisync.com</strong>. Please send it from there — or
+                  addressed to <strong>globisyncltd@gmail.com</strong>. Please send it from there — or
                   contact us directly using the options below.
                 </p>
                 <div className="mt-8 flex flex-col sm:flex-row gap-3">
@@ -269,7 +269,7 @@ const Contact = () => {
                   </a>
                   <a
                     data-testid={CONTACT.emailLink}
-                    href="mailto:growth@globisync.com"
+                    href="mailto:globisyncltd@gmail.com"
                     className="inline-flex items-center justify-center gap-2 border border-[#0A192F] text-[#0A192F] px-6 py-3 text-sm font-semibold tracking-wide hover:bg-[#0A192F] hover:text-white transition-colors"
                   >
                     <Mail className="h-4 w-4" /> Email Us
@@ -293,7 +293,7 @@ const Contact = () => {
               {
                 icon: Mail,
                 label: "Email",
-                content: <a href="mailto:growth@globisync.com" className="text-[#0A192F] underline underline-offset-4">growth@globisync.com</a>,
+                content: <a href="mailto:globisyncltd@gmail.com" className="text-[#0A192F] underline underline-offset-4">globisyncltd@gmail.com</a>,
               },
               {
                 icon: Phone,

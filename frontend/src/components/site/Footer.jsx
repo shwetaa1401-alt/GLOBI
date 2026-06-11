@@ -66,11 +66,11 @@ export const Footer = () => {
               <li>
                 <a
                   data-testid={FOOTER.emailLink}
-                  href="mailto:growth@globisync.com"
+                  href="mailto:globisyncltd@gmail.com"
                   className="inline-flex items-center gap-3 text-white/80 hover:text-[#D4AF37] transition-colors"
                 >
                   <Mail className="h-4 w-4 text-[#D4AF37]" />
-                  growth@globisync.com
+                  globisyncltd@gmail.com
                 </a>
               </li>
               <li>
