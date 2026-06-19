@@ -96,7 +96,7 @@ const Advisory = () => {
               <div className="lg:col-span-5">
                 <div className="relative">
                   <img
-                    src="https://customer-assets.emergentagent.com/job_market-expansion-hub-2/artifacts/4aj1wr6v_Sunny.jpg"
+                    src="https://customer-assets.emergentagent.com/job_market-expansion-hub-2/artifacts/byj0zslp_Gemini_Generated_Image_hs60afhs60afhs60%20%281%29.png"
                     alt="Sunny Chauhan, Lead Consultant at GlobiSync"
                     className="w-full aspect-[4/5] object-cover object-center"
                   />
@@ -151,9 +151,9 @@ const Advisory = () => {
                 <div className="relative">
                   <div className="overflow-hidden">
                     <img
-                      src="https://customer-assets.emergentagent.com/job_market-expansion-hub-2/artifacts/u3p4iwhm_image.png"
+                      src="https://customer-assets.emergentagent.com/job_market-expansion-hub-2/artifacts/4lg3hezw_Gemini_Generated_Image_boto27boto27boto.png"
                       alt="Zain Alvi, Senior Advisor at GlobiSync"
-                      className="w-full aspect-[4/5] object-cover object-center scale-[1.55] origin-center"
+                      className="w-full aspect-[4/5] object-cover object-center scale-[1.25] origin-center"
                     />
                   </div>
                   <div className="absolute -bottom-4 -right-4 bg-[#D4AF37] text-[#0A192F] px-6 py-3 text-xs uppercase tracking-[0.22em] font-bold z-10">
