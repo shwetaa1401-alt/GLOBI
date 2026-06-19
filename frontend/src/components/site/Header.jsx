@@ -39,16 +39,10 @@ export const Header = () => {
       <div className="mx-auto max-w-[1440px] px-6 md:px-12 lg:px-20">
         <div className="flex h-20 items-center justify-between">
           {/* Logo */}
-          <Link to="/" data-testid={NAV.logo} className="flex items-center gap-2 group">
-            <div className="flex h-9 w-9 items-center justify-center bg-[#0A192F] text-white font-serif text-lg tracking-tight">
-              G
-            </div>
-            <div className="flex flex-col leading-none">
-              <span className="font-serif text-lg text-[#0A192F] tracking-tight">GlobiSync</span>
-              <span className="font-sans text-[10px] uppercase tracking-[0.22em] text-[#D4AF37]">
-                Global Commerce
-              </span>
-            </div>
+          <Link to="/" data-testid={NAV.logo} className="flex items-center group">
+            <span className="font-serif text-2xl md:text-3xl text-[#0A192F] tracking-tight">
+              Globi<span className="text-[#D4AF37]">Sync</span>
+            </span>
           </Link>
 
           {/* Desktop nav */}

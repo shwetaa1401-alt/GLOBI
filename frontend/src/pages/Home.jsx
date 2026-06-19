@@ -76,7 +76,7 @@ const solutions = [
   },
 ];
 
-const industries = ["Fashion", "Beauty", "Lifestyle", "Home & Living", "Handmade", "Food & Specialty", "Manufacturing"];
+const industries = ["Fashion", "Beauty", "Lifestyle", "Home & Living", "Handmade", "Food & Specialty"];
 
 const FlowDiagram = ({ steps, invert = false }) => {
   const textColor = invert ? "text-white" : "text-[#0A192F]";

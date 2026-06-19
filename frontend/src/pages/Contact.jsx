@@ -327,7 +327,12 @@ const Contact = () => {
               {
                 icon: Mail,
                 label: "Email",
-                content: <a href="mailto:globisyncltd@gmail.com" className="text-[#0A192F] underline underline-offset-4">globisyncltd@gmail.com</a>,
+                content: (
+                  <div className="flex flex-col gap-1">
+                    <a href="mailto:globisyncltd@gmail.com" className="text-[#0A192F] underline underline-offset-4">globisyncltd@gmail.com</a>
+                    <a href="mailto:growth@globisync.com" className="text-[#0A192F] underline underline-offset-4">growth@globisync.com</a>
+                  </div>
+                ),
               },
               {
                 icon: Phone,

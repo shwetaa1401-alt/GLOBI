@@ -24,7 +24,7 @@ const FAQS = [
   },
   {
     q: "Why GlobiSync and not a traditional agency?",
-    a: "Most agencies add a layer between you and the thinking. At GlobiSync you work directly with senior advisors who have built and scaled businesses across these markets themselves — not account managers reading from a brief. And unlike a typical consultancy, we don't stop at strategy. We execute alongside you across listings, fulfilment and cross-border operations.",
+    a: "Most agencies add a layer between you and the thinking. At GlobiSync you work directly with senior advisors who have built and scaled businesses across these markets themselves — not account managers reading from a brief. And unlike a typical consultancy, we don't stop at strategy. We execute alongside you across listings, fulfilment and cross-border operations. Beyond the engagements themselves, we are building a platform to make global commerce easy — a single place where brands can plan, launch and operate across markets without stitching together half a dozen partners.",
   },
 ];
 

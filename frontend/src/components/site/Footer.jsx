@@ -75,6 +75,16 @@ export const Footer = () => {
               </li>
               <li>
                 <a
+                  data-testid="footer-growth-email"
+                  href="mailto:growth@globisync.com"
+                  className="inline-flex items-center gap-3 text-white/80 hover:text-[#D4AF37] transition-colors"
+                >
+                  <Mail className="h-4 w-4 text-[#D4AF37]" />
+                  growth@globisync.com
+                </a>
+              </li>
+              <li>
+                <a
                   data-testid="footer-phone-link"
                   href="tel:+447309721673"
                   className="inline-flex items-center gap-3 text-white/80 hover:text-[#D4AF37] transition-colors"
