@@ -26,7 +26,7 @@ const About = () => {
           </h1>
           <p className="mt-8 text-white/75 text-lg max-w-2xl leading-relaxed">
             GlobiSync is a UK-based international commerce consultancy. We help brands, manufacturers,
-            exporters and SMEs expand confidently between the United Kingdom, Asia and emerging markets.
+            Amazon sellers, exporters and SMEs expand confidently between the United Kingdom, Asia and emerging markets.
           </p>
         </div>
       </section>

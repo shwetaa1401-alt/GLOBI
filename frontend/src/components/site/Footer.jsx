@@ -18,7 +18,7 @@ export const Footer = () => {
               Strategic partners in international commerce.
             </h3>
             <p className="text-white/60 text-sm leading-relaxed max-w-md mb-8">
-              We help brands, manufacturers and exporters expand across the United Kingdom,
+              We help brands, manufacturers, Amazon sellers and exporters expand across the United Kingdom,
               Asia and emerging markets — without the burden of building local infrastructure.
             </p>
             <Link

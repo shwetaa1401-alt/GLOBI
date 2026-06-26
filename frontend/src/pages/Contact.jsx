@@ -8,6 +8,7 @@ const countries = [
   "India",
   "European Union",
   "United States",
+  "Canada",
   "United Arab Emirates",
   "Singapore",
   "Africa",

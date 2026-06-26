@@ -97,7 +97,7 @@ const Solutions = () => {
                 Enter the <span className="italic text-[#D4AF37]">United Kingdom</span>.
               </h2>
               <p className="mt-6 text-[#333333] text-lg leading-relaxed max-w-2xl">
-                Brands from India, the European Union, the United States, Africa and other international
+                Brands from India, the European Union, the United States, Canada, Africa and other international
                 markets send inventory to our UK warehouse. We onboard your catalogue, create marketplace
                 listings, run UK operations and manage customer orders — so your brand can reach UK
                 consumers without setting up its own UK presence.

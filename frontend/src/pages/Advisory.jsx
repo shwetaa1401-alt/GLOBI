@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowUpRight, Quote, Briefcase, ClipboardCheck, LineChart, ShoppingBag, Globe2, Users, CheckCircle2 } from "lucide-react";
+import { ArrowUpRight, Quote, Briefcase, ClipboardCheck, LineChart, ShoppingBag, Globe2, Users, CheckCircle2, Linkedin } from "lucide-react";
 import SectionHeading from "@/components/site/SectionHeading";
 
 const offerings = [
@@ -110,9 +110,21 @@ const Advisory = () => {
                 <h3 className="font-serif text-4xl md:text-6xl text-[#0A192F] tracking-tight leading-[1.05]">
                   Sunny Chauhan
                 </h3>
-                <p className="mt-2 text-[#333333] text-sm uppercase tracking-[0.2em]">
-                  Lead Consultant · MBA · United Kingdom
-                </p>
+                <div className="mt-2 flex flex-wrap items-center gap-3">
+                  <p className="text-[#333333] text-sm uppercase tracking-[0.2em]">
+                    Lead Consultant · MBA · United Kingdom
+                  </p>
+                  <a
+                    href="https://www.linkedin.com/in/sunnychauhanuk/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Sunny Chauhan on LinkedIn"
+                    data-testid="sunny-linkedin"
+                    className="inline-flex h-8 w-8 items-center justify-center border border-[#0A192F]/20 text-[#0A192F] hover:bg-[#0A192F] hover:text-[#D4AF37] hover:border-[#0A192F] transition-colors"
+                  >
+                    <Linkedin className="h-4 w-4" />
+                  </a>
+                </div>
 
                 <Quote className="h-7 w-7 text-[#D4AF37] mt-8" />
                 <p className="mt-4 text-[#1A1A1A] text-xl md:text-2xl leading-relaxed font-serif italic max-w-2xl">
@@ -166,9 +178,21 @@ const Advisory = () => {
                 <h3 className="font-serif text-4xl md:text-6xl text-[#0A192F] tracking-tight leading-[1.05]">
                   Zain Alvi
                 </h3>
-                <p className="mt-2 text-[#333333] text-sm uppercase tracking-[0.2em]">
-                  Senior Advisor · India &amp; Emerging Markets
-                </p>
+                <div className="mt-2 flex flex-wrap items-center gap-3">
+                  <p className="text-[#333333] text-sm uppercase tracking-[0.2em]">
+                    Senior Advisor · India &amp; Emerging Markets
+                  </p>
+                  <a
+                    href="https://www.linkedin.com/in/zainalvi/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Zain Alvi on LinkedIn"
+                    data-testid="zain-linkedin"
+                    className="inline-flex h-8 w-8 items-center justify-center border border-[#0A192F]/20 text-[#0A192F] hover:bg-[#0A192F] hover:text-[#D4AF37] hover:border-[#0A192F] transition-colors"
+                  >
+                    <Linkedin className="h-4 w-4" />
+                  </a>
+                </div>
 
                 <Quote className="h-7 w-7 text-[#D4AF37] mt-8" />
                 <p className="mt-4 text-[#1A1A1A] text-xl md:text-2xl leading-relaxed font-serif italic max-w-2xl">

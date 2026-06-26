@@ -52,7 +52,7 @@ const solutions = [
     badge: "For International Brands",
     icon: Building2,
     title: "Enter the United Kingdom",
-    desc: "Brands from India, the European Union, the United States, Africa and other international markets send inventory to our UK warehouse. We onboard your products, launch and operate your UK marketplace presence end-to-end.",
+    desc: "Brands from India, the European Union, the United States, Canada, Africa and other international markets send inventory to our UK warehouse. We onboard your products, launch and operate your UK marketplace presence end-to-end.",
     to: "/solutions",
     flow: ["Your Brand", "UK Warehouse", "UK Marketplaces", "UK Customers"],
   },
@@ -157,7 +157,7 @@ const Home = () => {
               <div className="border border-white/15 bg-white/5 backdrop-blur-sm p-8">
                 <div className="overline mb-4 !text-white/60">Your Gateway To</div>
                 <ul className="space-y-3 text-white/90 text-sm">
-                  {["United Kingdom", "India", "European Union", "United States", "Emerging Africa"].map((c) => (
+                  {["United Kingdom", "India", "European Union", "United States & Canada", "Emerging Africa"].map((c) => (
                     <li key={c} className="flex items-center gap-3 border-b border-white/10 pb-3 last:border-0 last:pb-0">
                       <span className="h-1 w-6 bg-[#D4AF37]" /> {c}
                     </li>
