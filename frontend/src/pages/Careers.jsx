@@ -26,7 +26,7 @@ const Careers = () => {
           </h1>
           <p className="mt-8 text-white/75 text-lg max-w-2xl leading-relaxed">
             We&apos;re a small, senior team across London and Mumbai building the operating system for
-            cross-border commerce. If you want to work with serious operators on serious problems,
+            cross-border commerce. If you want to work with seasoned practitioners on serious problems,
             we&apos;d love to hear from you.
           </p>
         </div>

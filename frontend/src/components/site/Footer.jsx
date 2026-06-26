@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Mail, Linkedin, ArrowUpRight, MapPin, Phone } from "lucide-react";
+import { Mail, Linkedin, Youtube, Facebook, Instagram, ArrowUpRight, MapPin, Phone } from "lucide-react";
 import { FOOTER } from "@/lib/testIds";
 
 export const Footer = () => {
@@ -108,6 +108,31 @@ export const Footer = () => {
                 </a>
               </li>
             </ul>
+
+            {/* Social icons */}
+            <div className="mt-6 pt-5 border-t border-white/10">
+              <div className="overline mb-3 !text-white/40 text-[10px]">Follow Us</div>
+              <div className="flex flex-wrap gap-2">
+                {[
+                  { Icon: Linkedin, href: "https://www.linkedin.com/company/108482827/", label: "LinkedIn", testid: "social-linkedin" },
+                  { Icon: Instagram, href: "https://www.instagram.com/globisync/", label: "Instagram", testid: "social-instagram" },
+                  { Icon: Facebook, href: "https://www.facebook.com/globisync", label: "Facebook", testid: "social-facebook" },
+                  { Icon: Youtube, href: "https://www.youtube.com/@globisync", label: "YouTube", testid: "social-youtube" },
+                ].map(({ Icon, href, label, testid }) => (
+                  <a
+                    key={label}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={label}
+                    data-testid={testid}
+                    className="inline-flex h-10 w-10 items-center justify-center border border-white/20 hover:border-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#0A192F] text-white/80 transition-all"
+                  >
+                    <Icon className="h-4 w-4" />
+                  </a>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
 
