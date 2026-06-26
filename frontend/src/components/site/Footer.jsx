@@ -40,6 +40,8 @@ export const Footer = () => {
                 ["/advisory", "Advisory"],
                 ["/infrastructure", "Infrastructure"],
                 ["/industries", "Industries"],
+                ["/blog", "Blog"],
+                ["/careers", "Careers"],
                 ["/contact", "Contact"],
               ].map(([to, label]) => (
                 <li key={to}>

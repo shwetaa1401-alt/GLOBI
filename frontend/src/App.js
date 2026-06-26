@@ -8,6 +8,9 @@ import Solutions from "@/pages/Services";
 import Advisory from "@/pages/Advisory";
 import Infrastructure from "@/pages/Fulfillment";
 import Industries from "@/pages/Industries";
+import Blog from "@/pages/Blog";
+import BlogPost from "@/pages/BlogPost";
+import Careers from "@/pages/Careers";
 import Contact from "@/pages/Contact";
 
 function App() {
@@ -24,6 +27,9 @@ function App() {
             <Route path="/infrastructure" element={<Infrastructure />} />
             <Route path="/fulfillment" element={<Infrastructure />} />
             <Route path="/industries" element={<Industries />} />
+            <Route path="/blog" element={<Blog />} />
+            <Route path="/blog/:slug" element={<BlogPost />} />
+            <Route path="/careers" element={<Careers />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="*" element={<Home />} />
           </Route>

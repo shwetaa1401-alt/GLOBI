@@ -1,0 +1,97 @@
+{
+  "_help": "Add or edit careers below. Each entry needs: id (URL-safe), title, team, location, type, experience, summary, responsibilities (list), requirements (list). After editing, the Careers page updates automatically.",
+  "roles": [
+    {
+      "id": "compliance",
+      "title": "Compliance Officer",
+      "team": "Operations",
+      "location": "Remote · UK / India",
+      "type": "Full-time",
+      "experience": "3+ years",
+      "summary": "Own cross-border regulatory readiness across all client engagements — from UK product compliance to Indian import documentation and marketplace category gating.",
+      "responsibilities": [
+        "Manage product compliance documentation for UK and EU marketplaces (CE / UKCA / safety marks)",
+        "Coordinate import / export paperwork between UK, India and Asian markets",
+        "Liaise with marketplaces on category gating, restricted-product approvals and account-health issues",
+        "Build internal SOPs for VAT, GST and customs duty workflows",
+        "Stay ahead of regulatory changes (UK GPSR, India FSSAI/BIS, EU updates) and brief the team"
+      ],
+      "requirements": [
+        "3+ years in international trade compliance, customs or marketplace operations",
+        "Working knowledge of HS codes, duty structures and import / export documentation",
+        "Familiarity with at least one major UK or Indian marketplace (Amazon, eBay, Flipkart)",
+        "Strong written communication — you will draft brand-facing compliance briefs",
+        "Comfortable working across UK and India time zones"
+      ]
+    },
+    {
+      "id": "ecommerce-assistant",
+      "title": "E-commerce Assistant",
+      "team": "Marketplace Operations",
+      "location": "Mumbai or Remote (India)",
+      "type": "Full-time",
+      "experience": "0–2 years",
+      "summary": "Support marketplace launches and daily operations across UK and Indian marketplaces — listings, content, inventory and customer responses for our client brands.",
+      "responsibilities": [
+        "Create and optimise marketplace listings (Amazon, eBay, Etsy, Flipkart, TikTok Shop)",
+        "Upload product catalogues, manage variations, prices and inventory feeds",
+        "Monitor account health, respond to marketplace cases and customer queries",
+        "Coordinate with the fulfillment team on inventory replenishment and inbound shipments",
+        "Produce weekly performance summaries for client account reviews"
+      ],
+      "requirements": [
+        "Strong attention to detail and a love for clean, well-merchandised listings",
+        "Comfort with spreadsheets and basic data formatting",
+        "Excellent written English",
+        "Curiosity about international consumer brands and marketplaces",
+        "Prior experience on Amazon Seller Central / Flipkart Seller Hub is a plus, not a must"
+      ]
+    },
+    {
+      "id": "business-development-manager",
+      "title": "Business Development Manager",
+      "team": "Growth",
+      "location": "London or Mumbai",
+      "type": "Full-time",
+      "experience": "5+ years",
+      "summary": "Own GlobiSync's growth pipeline — sourcing, qualifying and converting brands looking to expand internationally between the UK, India and emerging markets.",
+      "responsibilities": [
+        "Build and manage the inbound and outbound brand pipeline across UK and India",
+        "Run discovery calls, scope engagement structures and present proposals",
+        "Partner with the advisory team to land complex strategic accounts",
+        "Develop relationships with adjacent partners (3PLs, brand consultancies, trade bodies)",
+        "Own quarterly revenue targets and report into the leadership team"
+      ],
+      "requirements": [
+        "5+ years in B2B sales / business development at a consultancy, agency or SaaS",
+        "Demonstrated success closing £25k+ professional-services engagements",
+        "Comfort speaking with founders and senior brand operators",
+        "Existing network in UK D2C, Indian brands or international e-commerce a strong plus",
+        "Self-directed — you can run your own pipeline without hand-holding"
+      ]
+    },
+    {
+      "id": "social-media-marketing",
+      "title": "Social Media & Content Marketer",
+      "team": "Brand",
+      "location": "Remote · UK / India",
+      "type": "Full-time / Part-time",
+      "experience": "2+ years",
+      "summary": "Build GlobiSync's voice across LinkedIn, blog and email — turning advisory insight into content that brings inbound brand leads.",
+      "responsibilities": [
+        "Plan and publish weekly LinkedIn posts, monthly newsletters and quarterly content campaigns",
+        "Repurpose advisory team insight into shareable carousels, posts and short articles",
+        "Manage the editorial calendar across blog, LinkedIn and email",
+        "Track content performance and double down on what brings leads",
+        "Collaborate with design to keep visual identity tight and consistent"
+      ],
+      "requirements": [
+        "2+ years running B2B content marketing or LinkedIn for a brand / consultancy / agency",
+        "Strong writer — clean, confident, no jargon",
+        "Comfort interviewing senior people and translating to clean content",
+        "Working knowledge of LinkedIn analytics, scheduling tools and basic graphic tools (Canva / Figma)",
+        "Self-starter with a portfolio of published work we can review"
+      ]
+    }
+  ]
+}

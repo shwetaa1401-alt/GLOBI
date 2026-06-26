@@ -8,8 +8,9 @@ const links = [
   { to: "/about", label: "About", testid: NAV.about },
   { to: "/solutions", label: "Solutions", testid: NAV.services },
   { to: "/advisory", label: "Advisory", testid: "nav-advisory-link" },
-  { to: "/infrastructure", label: "Infrastructure", testid: NAV.fulfillment },
   { to: "/industries", label: "Industries", testid: NAV.industries },
+  { to: "/blog", label: "Blog", testid: "nav-blog-link" },
+  { to: "/careers", label: "Careers", testid: "nav-careers-link" },
   { to: "/contact", label: "Contact", testid: NAV.contact },
 ];
 
